@@ -11,5 +11,5 @@
 
 # Qml specific properties
 
-# saveFolder
-# volume
+## saveFolder
+## volume
