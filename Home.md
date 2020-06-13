@@ -1,4 +1,4 @@
-Welcome to the soloman wiki!
+# Welcome to the soloman wiki!
 
 ## Installation
     pip install soloman
