@@ -4,3 +4,4 @@ Navigation
 * [Types](https://github.com/deuteronomy-works/soloman/wiki/types)
 * * [Audio](https://github.com/deuteronomy-works/soloman/wiki/audio)
 * * [SAudio](https://github.com/deuteronomy-works/soloman/wiki/saudio)
+* * [SVideo](https://github.com/deuteronomy-works/soloman/wiki/video)
