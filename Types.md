@@ -31,3 +31,12 @@ Provides interface between the Qml type SVideo and python. So to communicate wit
 Provides video playing functions from Qml.
 ***
 [SVideo](https://github.com/deuteronomy-works/soloman/wiki/svideo)
+
+### fps_24
+provides a sleep helper function for opencv users. Use this instead of the time module sleep function, since this will avoid sleeping less that required for a smooth 24fps rate.
+
+### fps_30
+provides a sleep helper function for opencv users. Use this instead of the time module sleep function, since this will avoid sleeping less that required for a smooth 30fps rate.
+
+### fps_60
+provides a sleep helper function for opencv users. Use this instead of the time module sleep function, since this will avoid sleeping less that required for a smooth 60fps rate.
