@@ -6,3 +6,4 @@ Navigation
 * * [SAudio](https://github.com/deuteronomy-works/soloman/wiki/saudio)
 * * [SVideo](https://github.com/deuteronomy-works/soloman/wiki/svideo)
 * * [Video](https://github.com/deuteronomy-works/soloman/wiki/video)
+* [Change Log](https://github.com/deuteronomy-works/soloman/wiki/change-log)
