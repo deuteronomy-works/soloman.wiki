@@ -31,7 +31,7 @@ engine.load('example.qml')
 ```qml
 import QtQuick 2.14
 ...
-import soloman 2.1
+import soloman 2.4
 
 SAudio {
     id: aud
@@ -52,7 +52,7 @@ Button {
 ```qml
 import QtQuick 2.14
 ...
-import soloman 2.1
+import soloman 2.4
 
 SVideo {
     id: vid
