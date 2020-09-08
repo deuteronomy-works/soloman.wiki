@@ -2,7 +2,7 @@
 
 ### import statement
 ```qml
-import soloman 2.1
+import soloman 2.4
 ```
 
 ### Basic Usage
