@@ -27,7 +27,7 @@ play(filename)
 
 
 ### Properties
-* currentFrame
-* aspectRation
-* tile
-* tileEnumeration
+* currentFrame [str]
+* aspectRation [bool]
+* tile [int]
+* tileEnumeration [READONLY|int]
