@@ -29,9 +29,9 @@ engine.load('example.qml')
 *example.qml*
 
 ```qml
-import QtQuick 2.14
+import QtQuick 2.15
 ...
-import soloman 2.4
+import soloman 2.5
 
 SAudio {
     id: aud
@@ -50,9 +50,9 @@ Button {
 #### Play a video file
 
 ```qml
-import QtQuick 2.14
+import QtQuick 2.15
 ...
-import soloman 2.4
+import soloman 2.5
 
 SVideo {
     id: vid
