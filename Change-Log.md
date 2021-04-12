@@ -1,4 +1,7 @@
 # Change Logs
+### version 2.5
+[refer to milestone](https://github.com/deuteronomy-works/soloman/milestone/12)
+
 ### version 2.3
 * Add helper functions for OpenCV users to handle frames per second rates.
 
