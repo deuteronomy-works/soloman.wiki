@@ -30,4 +30,4 @@ play(filename)
 * currentFrame [str]
 * aspectRation [bool]
 * tile [int]
-* tileEnumeration [READONLY|int]
+* tileEnumeration [READONLY | int]
