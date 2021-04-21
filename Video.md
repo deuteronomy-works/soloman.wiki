@@ -111,6 +111,7 @@ It is also important you beef up your refresh rate for the `update` . It plays 2
 ### Methods
 
 * \__init__
+* get_current_frame
 * get_SVideo
 * show_frame
 * update
@@ -130,6 +131,21 @@ __init__(engine=None)
 ```python
 vid = soloman.Video(QmlEngine)
 ```
+
+
+
+#### get_current_frame
+Gives you the current frame.
+
+```python
+get_current_frame()
+```
+
+```python
+frame = solomon.Video(engine).get_SVideo('scr_01').get_current_frame()
+```
+
+`frame` is the filename of a temporary file, copy it to a location you can access later.
 
 
 
