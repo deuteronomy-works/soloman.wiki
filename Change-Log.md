@@ -1,4 +1,7 @@
 # Change Logs
+### version 2.9
+[refer to milestone](https://github.com/deuteronomy-works/soloman/milestone/16)
+
 ### version 2.5
 [refer to milestone](https://github.com/deuteronomy-works/soloman/milestone/12)
 
